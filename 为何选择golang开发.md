@@ -27,3 +27,5 @@ java很不适合开发exporter的重要原因有一点就是，“启动时内�
 rocketmq实例不多还好，但是想象一下如果redis,mysql的exporter也是用java写，那这个差值就大了，放大到整个集群将成为潜在风险，我想这也是mysql-exporter, redis-exporter官方为什么用golang写的原因之一。
 
 但是如果把request和max设置成一样，又很浪费。
+
+综上所述，golang是最好的选择。
