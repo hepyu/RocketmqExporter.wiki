@@ -22,5 +22,8 @@ golang是最适合的选择。常用选型不外乎java, python, golang。
 特别说明：
 
 java很不适合开发exporter的重要原因有一点就是，“启动时内存和CPU耗费”与“运行时内存和CPU耗费差异太大”，这就导致容器资源分配时request和max有不小差值，
-这个是很不好的，会留下隐患。rocketmq实例不多还好，但是想象一下如果redis,mysql的exporter也是用java写，那这个差值就大了，放大到整个集群将成为潜在风险，我想这也是mysql-exporter, redis-exporter官方为什么用golang写的原因之一。
+这个是很不好的，会留下隐患。
+
+rocketmq实例不多还好，但是想象一下如果redis,mysql的exporter也是用java写，那这个差值就大了，放大到整个集群将成为潜在风险，我想这也是mysql-exporter, redis-exporter官方为什么用golang写的原因之一。
+
 但是如果把request和max设置成一样，又很浪费。
