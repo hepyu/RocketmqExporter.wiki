@@ -17,3 +17,8 @@ https://github.com/hepyu/k8s-app-config/tree/master/product/standard/grafana-pro
 具体参见文章：[grafana&prometheus生产级容器化监控-2：监控rocketmq
 ](https://mp.weixin.qq.com/s?__biz=Mzg4MDEzMDM4MA==&mid=2247484224&idx=1&sn=7d0e5566291aa5d3ea2610682dfe5d9e&chksm=cf78a363f80f2a75f56c792808433eba5c6a3a46e3f5f8bcde2c97f4c5cc8dab95be206de43b&token=1374301315&lang=zh_CN#rd)
 
+# (3).使用注意事项
+
+1.rocketmq-dashboard默认只显示堆积数大于1000的metric项，主要是为了避免显示太多而凌乱，可以自行修改。
+
+2.当你使用broadcast模式发送消息时，消息堆积数是只增不减，因为consumer不会提交offset，所以你会看到这些topic的堆积数会很高，在做报警的时候要考虑过滤这类topic。
