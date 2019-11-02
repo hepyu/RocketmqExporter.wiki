@@ -16,8 +16,8 @@ golang是最适合的选择。常用选型不外乎java, python, golang。
 |              语言              |                            K8S生产资源分配                             |                     image大小                         |备注|
 | ------------------------------------ | ------------------------------------------------------------------- | --------------------------------------------------- |-------|
 | java | cpu:100m, memory:1G。 | 过百兆| 使用官方的rocketmq-exporter，java写的。 |
-| python |cpu:100m, memory:100m。|过百兆| 笔者开发，同样依赖于rocketmq-console，位于：https://github.com/hepyu/hpy-rocketmq-exporter |
-| golang |cpu:10m, memory:10m。|16MB||
+| python |cpu:100m, memory:100m。|过百兆| 笔者开发，依赖于rocketmq-console，位于：https://github.com/hepyu/hpy-rocketmq-exporter |
+| golang |cpu:10m, memory:10m。|16MB| 笔者开发，依赖于rocketmq-console，位于：https://github.com/hepyu/RocketmqExporter |
 
 特别说明：
 
