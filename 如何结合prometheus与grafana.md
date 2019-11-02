@@ -11,6 +11,11 @@ https://github.com/hepyu/k8s-app-config/tree/master/product/standard/grafana-pro
 具体实施步骤和相关生产拓扑描述参见文章：
 [grafana&prometheus生产级容器化监控-1：生产级容器化](https://mp.weixin.qq.com/s?__biz=Mzg4MDEzMDM4MA==&mid=2247484212&idx=1&sn=a544362016d88465b14897cd5ee5c2c5&chksm=cf78a317f80f2a01cf7636e223dd23cb04c15c3620ccab61972c4c8169d63994e16c3444daa8&token=1057335909&lang=zh_CN#rd)
 
+主要资源位置：
+
+[grafana消息堆积数dashboard](https://github.com/hepyu/k8s-app-config/tree/master/product/standard/grafana-prometheus-pro/grafana/provisioning/dashboards/mq-rocketmq)
+
+[prometheus.yml配置的抓取规则](https://github.com/hepyu/k8s-app-config/blob/master/product/standard/grafana-prometheus-pro/prometheus-mq-rocketmq/prometheus-mq-rocketmq-configmap.yaml)
 
 # (2).RocketmqExporter容器化
 
